@@ -1,0 +1,877 @@
+date,city,price
+2020-01-01,Toronto,115.1
+2020-02-01,Toronto,111.2
+2020-03-01,Toronto,87.4
+2020-04-01,Toronto,79.2
+2020-05-01,Toronto,91.4
+2020-06-01,Toronto,100.2
+2020-07-01,Toronto,104.4
+2020-08-01,Toronto,104.0
+2020-09-01,Toronto,102.1
+2020-10-01,Toronto,100.8
+2020-11-01,Toronto,99.5
+2020-12-01,Toronto,103.9
+2021-01-01,Toronto,110.8
+2021-02-01,Toronto,118.3
+2021-03-01,Toronto,124.0
+2021-04-01,Toronto,126.0
+2021-05-01,Toronto,130.1
+2021-06-01,Toronto,132.6
+2021-07-01,Toronto,136.3
+2021-08-01,Toronto,137.2
+2021-09-01,Toronto,137.7
+2021-10-01,Toronto,145.1
+2021-11-01,Toronto,144.1
+2021-12-01,Toronto,137.7
+2022-01-01,Toronto,145.9
+2022-02-01,Toronto,157.6
+2022-03-01,Toronto,173.2
+2022-04-01,Toronto,174.3
+2022-05-01,Toronto,198.2
+2022-06-01,Toronto,206.0
+2022-07-01,Toronto,181.7
+2022-08-01,Toronto,165.9
+2022-09-01,Toronto,149.0
+2022-10-01,Toronto,164.8
+2022-11-01,Toronto,162.2
+2022-12-01,Toronto,141.0
+2023-01-01,Toronto,148.8
+2023-02-01,Toronto,144.9
+2023-03-01,Toronto,146.0
+2023-04-01,Toronto,156.9
+2023-05-01,Toronto,156.6
+2023-06-01,Toronto,159.5
+2023-07-01,Toronto,162.3
+2023-08-01,Toronto,169.4
+2023-09-01,Toronto,165.8
+2023-10-01,Toronto,153.1
+2023-11-01,Toronto,149.1
+2023-12-01,Toronto,144.4
+2024-01-01,Toronto,144.4
+2024-02-01,Toronto,148.7
+2024-03-01,Toronto,154.1
+2024-04-01,Toronto,168.0
+2024-05-01,Toronto,165.6
+2024-06-01,Toronto,162.4
+2024-07-01,Toronto,167.0
+2024-08-01,Toronto,154.4
+2024-09-01,Toronto,148.8
+2024-10-01,Toronto,151.3
+2024-11-01,Toronto,152.6
+2024-12-01,Toronto,152.0
+2025-01-01,Toronto,155.7
+2025-02-01,Toronto,155.7
+2025-03-01,Toronto,153.6
+2025-04-01,Toronto,133.4
+2025-05-01,Toronto,136.7
+2025-06-01,Toronto,136.6
+2025-07-01,Toronto,135.7
+2025-08-01,Toronto,136.3
+2025-09-01,Toronto,139.4
+2025-10-01,Toronto,133.1
+2025-11-01,Toronto,137.2
+2025-12-01,Toronto,126.2
+2026-01-01,Toronto,127.2
+2020-01-01,Ottawa,111.9
+2020-02-01,Ottawa,108.5
+2020-03-01,Ottawa,85.5
+2020-04-01,Ottawa,78.3
+2020-05-01,Ottawa,90.6
+2020-06-01,Ottawa,99.5
+2020-07-01,Ottawa,103.7
+2020-08-01,Ottawa,103.3
+2020-09-01,Ottawa,101.2
+2020-10-01,Ottawa,100.3
+2020-11-01,Ottawa,98.8
+2020-12-01,Ottawa,103.2
+2021-01-01,Ottawa,110.7
+2021-02-01,Ottawa,117.7
+2021-03-01,Ottawa,123.2
+2021-04-01,Ottawa,125.4
+2021-05-01,Ottawa,129.8
+2021-06-01,Ottawa,131.3
+2021-07-01,Ottawa,134.5
+2021-08-01,Ottawa,135.7
+2021-09-01,Ottawa,136.4
+2021-10-01,Ottawa,143.4
+2021-11-01,Ottawa,142.7
+2021-12-01,Ottawa,136.2
+2022-01-01,Ottawa,144.2
+2022-02-01,Ottawa,156.0
+2022-03-01,Ottawa,172.2
+2022-04-01,Ottawa,174.2
+2022-05-01,Ottawa,198.0
+2022-06-01,Ottawa,205.7
+2022-07-01,Ottawa,181.4
+2022-08-01,Ottawa,165.7
+2022-09-01,Ottawa,148.7
+2022-10-01,Ottawa,164.6
+2022-11-01,Ottawa,161.8
+2022-12-01,Ottawa,140.8
+2023-01-01,Ottawa,148.6
+2023-02-01,Ottawa,146.2
+2023-03-01,Ottawa,147.7
+2023-04-01,Ottawa,157.8
+2023-05-01,Ottawa,156.2
+2023-06-01,Ottawa,158.8
+2023-07-01,Ottawa,161.9
+2023-08-01,Ottawa,168.8
+2023-09-01,Ottawa,165.1
+2023-10-01,Ottawa,152.6
+2023-11-01,Ottawa,148.8
+2023-12-01,Ottawa,144.0
+2024-01-01,Ottawa,144.0
+2024-02-01,Ottawa,148.4
+2024-03-01,Ottawa,153.5
+2024-04-01,Ottawa,167.3
+2024-05-01,Ottawa,165.3
+2024-06-01,Ottawa,162.0
+2024-07-01,Ottawa,166.6
+2024-08-01,Ottawa,154.2
+2024-09-01,Ottawa,148.7
+2024-10-01,Ottawa,150.7
+2024-11-01,Ottawa,152.3
+2024-12-01,Ottawa,152.1
+2025-01-01,Ottawa,155.6
+2025-02-01,Ottawa,155.6
+2025-03-01,Ottawa,153.7
+2025-04-01,Ottawa,132.4
+2025-05-01,Ottawa,136.0
+2025-06-01,Ottawa,134.9
+2025-07-01,Ottawa,134.4
+2025-08-01,Ottawa,135.4
+2025-09-01,Ottawa,138.2
+2025-10-01,Ottawa,132.0
+2025-11-01,Ottawa,136.2
+2025-12-01,Ottawa,124.8
+2026-01-01,Ottawa,126.1
+2020-01-01,Thunder Bay,127.6
+2020-02-01,Thunder Bay,126.0
+2020-03-01,Thunder Bay,111.8
+2020-04-01,Thunder Bay,84.9
+2020-05-01,Thunder Bay,100.2
+2020-06-01,Thunder Bay,111.9
+2020-07-01,Thunder Bay,117.7
+2020-08-01,Thunder Bay,116.1
+2020-09-01,Thunder Bay,116.4
+2020-10-01,Thunder Bay,116.0
+2020-11-01,Thunder Bay,113.3
+2020-12-01,Thunder Bay,115.3
+2021-01-01,Thunder Bay,121.4
+2021-02-01,Thunder Bay,125.5
+2021-03-01,Thunder Bay,133.0
+2021-04-01,Thunder Bay,138.5
+2021-05-01,Thunder Bay,138.5
+2021-06-01,Thunder Bay,140.1
+2021-07-01,Thunder Bay,146.2
+2021-08-01,Thunder Bay,146.7
+2021-09-01,Thunder Bay,146.8
+2021-10-01,Thunder Bay,153.8
+2021-11-01,Thunder Bay,153.8
+2021-12-01,Thunder Bay,144.5
+2022-01-01,Thunder Bay,149.9
+2022-02-01,Thunder Bay,157.4
+2022-03-01,Thunder Bay,187.2
+2022-04-01,Thunder Bay,187.9
+2022-05-01,Thunder Bay,196.5
+2022-06-01,Thunder Bay,214.4
+2022-07-01,Thunder Bay,186.8
+2022-08-01,Thunder Bay,164.4
+2022-09-01,Thunder Bay,165.1
+2022-10-01,Thunder Bay,186.0
+2022-11-01,Thunder Bay,159.7
+2022-12-01,Thunder Bay,140.0
+2023-01-01,Thunder Bay,150.5
+2023-02-01,Thunder Bay,151.7
+2023-03-01,Thunder Bay,160.7
+2023-04-01,Thunder Bay,165.7
+2023-05-01,Thunder Bay,163.0
+2023-06-01,Thunder Bay,167.1
+2023-07-01,Thunder Bay,162.3
+2023-08-01,Thunder Bay,170.0
+2023-09-01,Thunder Bay,168.5
+2023-10-01,Thunder Bay,154.3
+2023-11-01,Thunder Bay,153.0
+2023-12-01,Thunder Bay,136.8
+2024-01-01,Thunder Bay,136.8
+2024-02-01,Thunder Bay,150.2
+2024-03-01,Thunder Bay,162.3
+2024-04-01,Thunder Bay,169.1
+2024-05-01,Thunder Bay,167.5
+2024-06-01,Thunder Bay,159.7
+2024-07-01,Thunder Bay,167.2
+2024-08-01,Thunder Bay,166.8
+2024-09-01,Thunder Bay,157.7
+2024-10-01,Thunder Bay,158.9
+2024-11-01,Thunder Bay,152.9
+2024-12-01,Thunder Bay,152.8
+2025-01-01,Thunder Bay,151.2
+2025-02-01,Thunder Bay,155.1
+2025-03-01,Thunder Bay,154.9
+2025-04-01,Thunder Bay,135.3
+2025-05-01,Thunder Bay,136.6
+2025-06-01,Thunder Bay,135.0
+2025-07-01,Thunder Bay,134.0
+2025-08-01,Thunder Bay,138.4
+2025-09-01,Thunder Bay,134.1
+2025-10-01,Thunder Bay,129.6
+2025-11-01,Thunder Bay,133.6
+2025-12-01,Thunder Bay,118.4
+2026-01-01,Thunder Bay,122.6
+2020-01-01,"St. John'S, Newfoundland",123.7
+2020-02-01,"St. John'S, Newfoundland",120.1
+2020-03-01,"St. John'S, Newfoundland",123.1
+2020-04-01,"St. John'S, Newfoundland",81.4
+2020-05-01,"St. John'S, Newfoundland",91.9
+2020-06-01,"St. John'S, Newfoundland",103.0
+2020-07-01,"St. John'S, Newfoundland",107.2
+2020-08-01,"St. John'S, Newfoundland",106.7
+2020-09-01,"St. John'S, Newfoundland",110.8
+2020-10-01,"St. John'S, Newfoundland",110.3
+2020-11-01,"St. John'S, Newfoundland",112.0
+2020-12-01,"St. John'S, Newfoundland",117.3
+2021-01-01,"St. John'S, Newfoundland",124.6
+2021-02-01,"St. John'S, Newfoundland",130.9
+2021-03-01,"St. John'S, Newfoundland",141.6
+2021-04-01,"St. John'S, Newfoundland",141.1
+2021-05-01,"St. John'S, Newfoundland",143.7
+2021-06-01,"St. John'S, Newfoundland",145.0
+2021-07-01,"St. John'S, Newfoundland",153.1
+2021-08-01,"St. John'S, Newfoundland",152.1
+2021-09-01,"St. John'S, Newfoundland",153.8
+2021-10-01,"St. John'S, Newfoundland",160.1
+2021-11-01,"St. John'S, Newfoundland",159.1
+2021-12-01,"St. John'S, Newfoundland",151.8
+2022-01-01,"St. John'S, Newfoundland",159.0
+2022-02-01,"St. John'S, Newfoundland",171.1
+2022-03-01,"St. John'S, Newfoundland",187.9
+2022-04-01,"St. John'S, Newfoundland",189.8
+2022-05-01,"St. John'S, Newfoundland",215.8
+2022-06-01,"St. John'S, Newfoundland",219.8
+2022-07-01,"St. John'S, Newfoundland",201.2
+2022-08-01,"St. John'S, Newfoundland",184.4
+2022-09-01,"St. John'S, Newfoundland",166.8
+2022-10-01,"St. John'S, Newfoundland",180.3
+2022-11-01,"St. John'S, Newfoundland",181.5
+2022-12-01,"St. John'S, Newfoundland",157.9
+2023-01-01,"St. John'S, Newfoundland",165.5
+2023-02-01,"St. John'S, Newfoundland",166.2
+2023-03-01,"St. John'S, Newfoundland",165.1
+2023-04-01,"St. John'S, Newfoundland",174.3
+2023-05-01,"St. John'S, Newfoundland",165.5
+2023-06-01,"St. John'S, Newfoundland",168.4
+2023-07-01,"St. John'S, Newfoundland",174.3
+2023-08-01,"St. John'S, Newfoundland",188.0
+2023-09-01,"St. John'S, Newfoundland",190.0
+2023-10-01,"St. John'S, Newfoundland",174.0
+2023-11-01,"St. John'S, Newfoundland",168.3
+2023-12-01,"St. John'S, Newfoundland",162.7
+2024-01-01,"St. John'S, Newfoundland",161.2
+2024-02-01,"St. John'S, Newfoundland",168.5
+2024-03-01,"St. John'S, Newfoundland",173.6
+2024-04-01,"St. John'S, Newfoundland",188.5
+2024-05-01,"St. John'S, Newfoundland",184.9
+2024-06-01,"St. John'S, Newfoundland",177.2
+2024-07-01,"St. John'S, Newfoundland",180.8
+2024-08-01,"St. John'S, Newfoundland",168.9
+2024-09-01,"St. John'S, Newfoundland",163.3
+2024-10-01,"St. John'S, Newfoundland",165.6
+2024-11-01,"St. John'S, Newfoundland",165.8
+2024-12-01,"St. John'S, Newfoundland",164.8
+2025-01-01,"St. John'S, Newfoundland",169.9
+2025-02-01,"St. John'S, Newfoundland",172.1
+2025-03-01,"St. John'S, Newfoundland",168.5
+2025-04-01,"St. John'S, Newfoundland",149.0
+2025-05-01,"St. John'S, Newfoundland",149.5
+2025-06-01,"St. John'S, Newfoundland",150.1
+2025-07-01,"St. John'S, Newfoundland",149.8
+2025-08-01,"St. John'S, Newfoundland",151.5
+2025-09-01,"St. John'S, Newfoundland",154.8
+2025-10-01,"St. John'S, Newfoundland",149.6
+2025-11-01,"St. John'S, Newfoundland",152.7
+2025-12-01,"St. John'S, Newfoundland",143.9
+2026-01-01,"St. John'S, Newfoundland",138.9
+2020-01-01,Charlottetown,113.8
+2020-02-01,Charlottetown,111.0
+2020-03-01,Charlottetown,111.4
+2020-04-01,Charlottetown,73.5
+2020-05-01,Charlottetown,83.0
+2020-06-01,Charlottetown,94.8
+2020-07-01,Charlottetown,99.7
+2020-08-01,Charlottetown,99.5
+2020-09-01,Charlottetown,99.6
+2020-10-01,Charlottetown,99.6
+2020-11-01,Charlottetown,95.9
+2020-12-01,Charlottetown,101.7
+2021-01-01,Charlottetown,109.0
+2021-02-01,Charlottetown,115.3
+2021-03-01,Charlottetown,125.5
+2021-04-01,Charlottetown,126.1
+2021-05-01,Charlottetown,129.5
+2021-06-01,Charlottetown,130.9
+2021-07-01,Charlottetown,136.9
+2021-08-01,Charlottetown,136.8
+2021-09-01,Charlottetown,137.5
+2021-10-01,Charlottetown,143.9
+2021-11-01,Charlottetown,143.5
+2021-12-01,Charlottetown,134.8
+2022-01-01,Charlottetown,143.3
+2022-02-01,Charlottetown,155.0
+2022-03-01,Charlottetown,172.6
+2022-04-01,Charlottetown,170.9
+2022-05-01,Charlottetown,201.1
+2022-06-01,Charlottetown,214.2
+2022-07-01,Charlottetown,196.4
+2022-08-01,Charlottetown,180.1
+2022-09-01,Charlottetown,163.8
+2022-10-01,Charlottetown,177.1
+2022-11-01,Charlottetown,177.3
+2022-12-01,Charlottetown,151.2
+2023-01-01,Charlottetown,161.7
+2023-02-01,Charlottetown,162.9
+2023-03-01,Charlottetown,160.8
+2023-04-01,Charlottetown,168.4
+2023-05-01,Charlottetown,161.2
+2023-06-01,Charlottetown,163.4
+2023-07-01,Charlottetown,173.1
+2023-08-01,Charlottetown,185.2
+2023-09-01,Charlottetown,184.9
+2023-10-01,Charlottetown,165.7
+2023-11-01,Charlottetown,161.3
+2023-12-01,Charlottetown,157.9
+2024-01-01,Charlottetown,156.6
+2024-02-01,Charlottetown,162.4
+2024-03-01,Charlottetown,164.9
+2024-04-01,Charlottetown,174.8
+2024-05-01,Charlottetown,177.9
+2024-06-01,Charlottetown,171.8
+2024-07-01,Charlottetown,176.7
+2024-08-01,Charlottetown,164.3
+2024-09-01,Charlottetown,159.5
+2024-10-01,Charlottetown,162.6
+2024-11-01,Charlottetown,163.6
+2024-12-01,Charlottetown,160.6
+2025-01-01,Charlottetown,173.3
+2025-02-01,Charlottetown,171.2
+2025-03-01,Charlottetown,163.3
+2025-04-01,Charlottetown,146.8
+2025-05-01,Charlottetown,148.6
+2025-06-01,Charlottetown,148.2
+2025-07-01,Charlottetown,147.8
+2025-08-01,Charlottetown,150.2
+2025-09-01,Charlottetown,152.8
+2025-10-01,Charlottetown,146.1
+2025-11-01,Charlottetown,147.3
+2025-12-01,Charlottetown,141.4
+2026-01-01,Charlottetown,141.1
+2020-01-01,Halifax,112.5
+2020-02-01,Halifax,107.5
+2020-03-01,Halifax,110.0
+2020-04-01,Halifax,67.9
+2020-05-01,Halifax,78.5
+2020-06-01,Halifax,89.8
+2020-07-01,Halifax,96.1
+2020-08-01,Halifax,94.7
+2020-09-01,Halifax,94.9
+2020-10-01,Halifax,94.1
+2020-11-01,Halifax,91.0
+2020-12-01,Halifax,96.7
+2021-01-01,Halifax,107.2
+2021-02-01,Halifax,115.4
+2021-03-01,Halifax,125.0
+2021-04-01,Halifax,125.0
+2021-05-01,Halifax,127.7
+2021-06-01,Halifax,129.2
+2021-07-01,Halifax,135.2
+2021-08-01,Halifax,134.3
+2021-09-01,Halifax,135.1
+2021-10-01,Halifax,142.4
+2021-11-01,Halifax,140.8
+2021-12-01,Halifax,130.9
+2022-01-01,Halifax,141.2
+2022-02-01,Halifax,154.0
+2022-03-01,Halifax,171.3
+2022-04-01,Halifax,169.0
+2022-05-01,Halifax,196.3
+2022-06-01,Halifax,208.1
+2022-07-01,Halifax,188.0
+2022-08-01,Halifax,170.3
+2022-09-01,Halifax,153.7
+2022-10-01,Halifax,167.2
+2022-11-01,Halifax,170.5
+2022-12-01,Halifax,144.0
+2023-01-01,Halifax,151.2
+2023-02-01,Halifax,151.5
+2023-03-01,Halifax,150.1
+2023-04-01,Halifax,163.3
+2023-05-01,Halifax,151.3
+2023-06-01,Halifax,153.1
+2023-07-01,Halifax,173.6
+2023-08-01,Halifax,185.0
+2023-09-01,Halifax,182.4
+2023-10-01,Halifax,166.4
+2023-11-01,Halifax,161.7
+2023-12-01,Halifax,154.4
+2024-01-01,Halifax,154.5
+2024-02-01,Halifax,160.7
+2024-03-01,Halifax,165.0
+2024-04-01,Halifax,177.5
+2024-05-01,Halifax,179.4
+2024-06-01,Halifax,171.1
+2024-07-01,Halifax,174.2
+2024-08-01,Halifax,160.7
+2024-09-01,Halifax,154.6
+2024-10-01,Halifax,155.0
+2024-11-01,Halifax,156.4
+2024-12-01,Halifax,154.4
+2025-01-01,Halifax,163.1
+2025-02-01,Halifax,163.1
+2025-03-01,Halifax,158.0
+2025-04-01,Halifax,140.0
+2025-05-01,Halifax,142.1
+2025-06-01,Halifax,141.4
+2025-07-01,Halifax,142.8
+2025-08-01,Halifax,145.8
+2025-09-01,Halifax,147.4
+2025-10-01,Halifax,138.1
+2025-11-01,Halifax,143.3
+2025-12-01,Halifax,131.9
+2026-01-01,Halifax,130.2
+2020-01-01,"Saint John, New Brunswick",117.8
+2020-02-01,"Saint John, New Brunswick",113.3
+2020-03-01,"Saint John, New Brunswick",117.2
+2020-04-01,"Saint John, New Brunswick",73.5
+2020-05-01,"Saint John, New Brunswick",83.1
+2020-06-01,"Saint John, New Brunswick",92.8
+2020-07-01,"Saint John, New Brunswick",98.2
+2020-08-01,"Saint John, New Brunswick",96.9
+2020-09-01,"Saint John, New Brunswick",97.9
+2020-10-01,"Saint John, New Brunswick",96.8
+2020-11-01,"Saint John, New Brunswick",94.3
+2020-12-01,"Saint John, New Brunswick",99.1
+2021-01-01,"Saint John, New Brunswick",105.9
+2021-02-01,"Saint John, New Brunswick",112.4
+2021-03-01,"Saint John, New Brunswick",123.2
+2021-04-01,"Saint John, New Brunswick",125.7
+2021-05-01,"Saint John, New Brunswick",128.8
+2021-06-01,"Saint John, New Brunswick",130.3
+2021-07-01,"Saint John, New Brunswick",135.5
+2021-08-01,"Saint John, New Brunswick",136.4
+2021-09-01,"Saint John, New Brunswick",137.7
+2021-10-01,"Saint John, New Brunswick",143.1
+2021-11-01,"Saint John, New Brunswick",146.0
+2021-12-01,"Saint John, New Brunswick",139.7
+2022-01-01,"Saint John, New Brunswick",142.1
+2022-02-01,"Saint John, New Brunswick",153.3
+2022-03-01,"Saint John, New Brunswick",169.7
+2022-04-01,"Saint John, New Brunswick",174.3
+2022-05-01,"Saint John, New Brunswick",194.7
+2022-06-01,"Saint John, New Brunswick",210.7
+2022-07-01,"Saint John, New Brunswick",192.9
+2022-08-01,"Saint John, New Brunswick",177.2
+2022-09-01,"Saint John, New Brunswick",158.8
+2022-10-01,"Saint John, New Brunswick",173.7
+2022-11-01,"Saint John, New Brunswick",174.4
+2022-12-01,"Saint John, New Brunswick",149.5
+2023-01-01,"Saint John, New Brunswick",157.3
+2023-02-01,"Saint John, New Brunswick",158.8
+2023-03-01,"Saint John, New Brunswick",156.8
+2023-04-01,"Saint John, New Brunswick",169.3
+2023-05-01,"Saint John, New Brunswick",159.1
+2023-06-01,"Saint John, New Brunswick",161.4
+2023-07-01,"Saint John, New Brunswick",170.1
+2023-08-01,"Saint John, New Brunswick",182.6
+2023-09-01,"Saint John, New Brunswick",184.5
+2023-10-01,"Saint John, New Brunswick",167.4
+2023-11-01,"Saint John, New Brunswick",160.3
+2023-12-01,"Saint John, New Brunswick",154.7
+2024-01-01,"Saint John, New Brunswick",152.7
+2024-02-01,"Saint John, New Brunswick",158.6
+2024-03-01,"Saint John, New Brunswick",163.2
+2024-04-01,"Saint John, New Brunswick",176.9
+2024-05-01,"Saint John, New Brunswick",172.3
+2024-06-01,"Saint John, New Brunswick",166.6
+2024-07-01,"Saint John, New Brunswick",170.7
+2024-08-01,"Saint John, New Brunswick",157.4
+2024-09-01,"Saint John, New Brunswick",152.8
+2024-10-01,"Saint John, New Brunswick",155.9
+2024-11-01,"Saint John, New Brunswick",156.7
+2024-12-01,"Saint John, New Brunswick",155.0
+2025-01-01,"Saint John, New Brunswick",163.6
+2025-02-01,"Saint John, New Brunswick",163.5
+2025-03-01,"Saint John, New Brunswick",157.1
+2025-04-01,"Saint John, New Brunswick",138.0
+2025-05-01,"Saint John, New Brunswick",140.4
+2025-06-01,"Saint John, New Brunswick",140.2
+2025-07-01,"Saint John, New Brunswick",140.4
+2025-08-01,"Saint John, New Brunswick",142.9
+2025-09-01,"Saint John, New Brunswick",145.8
+2025-10-01,"Saint John, New Brunswick",145.3
+2025-11-01,"Saint John, New Brunswick",148.7
+2025-12-01,"Saint John, New Brunswick",135.9
+2026-01-01,"Saint John, New Brunswick",130.0
+2020-01-01,Montreal,122.3
+2020-02-01,Montreal,120.1
+2020-03-01,Montreal,118.1
+2020-04-01,Montreal,85.5
+2020-05-01,Montreal,97.0
+2020-06-01,Montreal,105.7
+2020-07-01,Montreal,110.6
+2020-08-01,Montreal,109.4
+2020-09-01,Montreal,106.7
+2020-10-01,Montreal,105.4
+2020-11-01,Montreal,104.8
+2020-12-01,Montreal,108.8
+2021-01-01,Montreal,115.2
+2021-02-01,Montreal,122.5
+2021-03-01,Montreal,129.1
+2021-04-01,Montreal,128.4
+2021-05-01,Montreal,133.8
+2021-06-01,Montreal,136.4
+2021-07-01,Montreal,139.6
+2021-08-01,Montreal,141.2
+2021-09-01,Montreal,143.4
+2021-10-01,Montreal,151.6
+2021-11-01,Montreal,152.1
+2021-12-01,Montreal,148.4
+2022-01-01,Montreal,155.3
+2022-02-01,Montreal,166.6
+2022-03-01,Montreal,183.8
+2022-04-01,Montreal,181.0
+2022-05-01,Montreal,205.6
+2022-06-01,Montreal,216.6
+2022-07-01,Montreal,197.6
+2022-08-01,Montreal,183.6
+2022-09-01,Montreal,161.0
+2022-10-01,Montreal,173.6
+2022-11-01,Montreal,173.6
+2022-12-01,Montreal,151.7
+2023-01-01,Montreal,160.4
+2023-02-01,Montreal,157.9
+2023-03-01,Montreal,160.1
+2023-04-01,Montreal,167.4
+2023-05-01,Montreal,166.5
+2023-06-01,Montreal,169.2
+2023-07-01,Montreal,171.9
+2023-08-01,Montreal,179.8
+2023-09-01,Montreal,178.5
+2023-10-01,Montreal,166.3
+2023-11-01,Montreal,162.0
+2023-12-01,Montreal,158.5
+2024-01-01,Montreal,158.5
+2024-02-01,Montreal,163.4
+2024-03-01,Montreal,168.7
+2024-04-01,Montreal,178.8
+2024-05-01,Montreal,176.8
+2024-06-01,Montreal,171.9
+2024-07-01,Montreal,175.0
+2024-08-01,Montreal,160.4
+2024-09-01,Montreal,154.9
+2024-10-01,Montreal,156.0
+2024-11-01,Montreal,158.3
+2024-12-01,Montreal,158.7
+2025-01-01,Montreal,163.0
+2025-02-01,Montreal,162.4
+2025-03-01,Montreal,158.6
+2025-04-01,Montreal,158.6
+2025-05-01,Montreal,160.8
+2025-06-01,Montreal,159.0
+2025-07-01,Montreal,156.7
+2025-08-01,Montreal,158.7
+2025-09-01,Montreal,162.3
+2025-10-01,Montreal,153.5
+2025-11-01,Montreal,155.8
+2025-12-01,Montreal,146.4
+2026-01-01,Montreal,146.1
+2020-01-01,Winnipeg,101.6
+2020-02-01,Winnipeg,102.5
+2020-03-01,Winnipeg,106.9
+2020-04-01,Winnipeg,67.7
+2020-05-01,Winnipeg,85.5
+2020-06-01,Winnipeg,95.6
+2020-07-01,Winnipeg,99.9
+2020-08-01,Winnipeg,98.0
+2020-09-01,Winnipeg,96.7
+2020-10-01,Winnipeg,101.3
+2020-11-01,Winnipeg,95.9
+2020-12-01,Winnipeg,95.6
+2021-01-01,Winnipeg,102.5
+2021-02-01,Winnipeg,109.1
+2021-03-01,Winnipeg,115.9
+2021-04-01,Winnipeg,122.5
+2021-05-01,Winnipeg,127.8
+2021-06-01,Winnipeg,127.1
+2021-07-01,Winnipeg,131.5
+2021-08-01,Winnipeg,131.8
+2021-09-01,Winnipeg,131.8
+2021-10-01,Winnipeg,141.4
+2021-11-01,Winnipeg,138.7
+2021-12-01,Winnipeg,130.7
+2022-01-01,Winnipeg,138.2
+2022-02-01,Winnipeg,147.2
+2022-03-01,Winnipeg,170.0
+2022-04-01,Winnipeg,170.9
+2022-05-01,Winnipeg,183.4
+2022-06-01,Winnipeg,205.3
+2022-07-01,Winnipeg,191.1
+2022-08-01,Winnipeg,169.9
+2022-09-01,Winnipeg,169.2
+2022-10-01,Winnipeg,184.3
+2022-11-01,Winnipeg,171.9
+2022-12-01,Winnipeg,150.7
+2023-01-01,Winnipeg,147.3
+2023-02-01,Winnipeg,153.1
+2023-03-01,Winnipeg,151.5
+2023-04-01,Winnipeg,162.5
+2023-05-01,Winnipeg,162.9
+2023-06-01,Winnipeg,157.6
+2023-07-01,Winnipeg,157.5
+2023-08-01,Winnipeg,163.0
+2023-09-01,Winnipeg,163.5
+2023-10-01,Winnipeg,155.9
+2023-11-01,Winnipeg,151.6
+2023-12-01,Winnipeg,136.4
+2024-01-01,Winnipeg,118.0
+2024-02-01,Winnipeg,125.6
+2024-03-01,Winnipeg,135.6
+2024-04-01,Winnipeg,141.5
+2024-05-01,Winnipeg,141.4
+2024-06-01,Winnipeg,137.1
+2024-07-01,Winnipeg,144.3
+2024-08-01,Winnipeg,139.0
+2024-09-01,Winnipeg,132.5
+2024-10-01,Winnipeg,125.1
+2024-11-01,Winnipeg,128.1
+2024-12-01,Winnipeg,128.3
+2025-01-01,Winnipeg,145.2
+2025-02-01,Winnipeg,155.6
+2025-03-01,Winnipeg,153.0
+2025-04-01,Winnipeg,132.2
+2025-05-01,Winnipeg,132.4
+2025-06-01,Winnipeg,132.2
+2025-07-01,Winnipeg,134.6
+2025-08-01,Winnipeg,138.0
+2025-09-01,Winnipeg,135.3
+2025-10-01,Winnipeg,127.0
+2025-11-01,Winnipeg,130.6
+2025-12-01,Winnipeg,116.8
+2026-01-01,Winnipeg,118.7
+2020-01-01,Regina,109.7
+2020-02-01,Regina,105.1
+2020-03-01,Regina,103.0
+2020-04-01,Regina,71.8
+2020-05-01,Regina,88.1
+2020-06-01,Regina,96.7
+2020-07-01,Regina,102.4
+2020-08-01,Regina,101.2
+2020-09-01,Regina,103.1
+2020-10-01,Regina,97.8
+2020-11-01,Regina,98.5
+2020-12-01,Regina,100.2
+2021-01-01,Regina,104.1
+2021-02-01,Regina,110.6
+2021-03-01,Regina,120.5
+2021-04-01,Regina,127.8
+2021-05-01,Regina,127.0
+2021-06-01,Regina,127.1
+2021-07-01,Regina,131.8
+2021-08-01,Regina,131.8
+2021-09-01,Regina,131.8
+2021-10-01,Regina,141.8
+2021-11-01,Regina,143.4
+2021-12-01,Regina,130.7
+2022-01-01,Regina,136.7
+2022-02-01,Regina,146.1
+2022-03-01,Regina,168.7
+2022-04-01,Regina,167.2
+2022-05-01,Regina,181.8
+2022-06-01,Regina,203.8
+2022-07-01,Regina,192.3
+2022-08-01,Regina,158.1
+2022-09-01,Regina,158.2
+2022-10-01,Regina,178.3
+2022-11-01,Regina,162.5
+2022-12-01,Regina,142.0
+2023-01-01,Regina,147.6
+2023-02-01,Regina,147.9
+2023-03-01,Regina,155.1
+2023-04-01,Regina,160.5
+2023-05-01,Regina,160.0
+2023-06-01,Regina,159.8
+2023-07-01,Regina,156.3
+2023-08-01,Regina,163.3
+2023-09-01,Regina,163.7
+2023-10-01,Regina,157.0
+2023-11-01,Regina,149.5
+2023-12-01,Regina,137.0
+2024-01-01,Regina,133.0
+2024-02-01,Regina,139.4
+2024-03-01,Regina,151.4
+2024-04-01,Regina,157.5
+2024-05-01,Regina,156.8
+2024-06-01,Regina,153.8
+2024-07-01,Regina,158.3
+2024-08-01,Regina,155.9
+2024-09-01,Regina,150.1
+2024-10-01,Regina,146.8
+2024-11-01,Regina,146.8
+2024-12-01,Regina,146.8
+2025-01-01,Regina,150.8
+2025-02-01,Regina,156.9
+2025-03-01,Regina,153.7
+2025-04-01,Regina,138.8
+2025-05-01,Regina,135.2
+2025-06-01,Regina,132.8
+2025-07-01,Regina,131.8
+2025-08-01,Regina,139.4
+2025-09-01,Regina,139.7
+2025-10-01,Regina,131.9
+2025-11-01,Regina,129.1
+2025-12-01,Regina,125.5
+2026-01-01,Regina,122.1
+2020-01-01,Calgary,101.5
+2020-02-01,Calgary,99.0
+2020-03-01,Calgary,96.7
+2020-04-01,Calgary,66.1
+2020-05-01,Calgary,87.1
+2020-06-01,Calgary,95.2
+2020-07-01,Calgary,97.4
+2020-08-01,Calgary,97.5
+2020-09-01,Calgary,104.9
+2020-10-01,Calgary,104.5
+2020-11-01,Calgary,103.7
+2020-12-01,Calgary,101.8
+2021-01-01,Calgary,102.8
+2021-02-01,Calgary,111.4
+2021-03-01,Calgary,117.3
+2021-04-01,Calgary,123.5
+2021-05-01,Calgary,127.3
+2021-06-01,Calgary,130.4
+2021-07-01,Calgary,135.6
+2021-08-01,Calgary,135.3
+2021-09-01,Calgary,133.1
+2021-10-01,Calgary,141.0
+2021-11-01,Calgary,141.9
+2021-12-01,Calgary,139.5
+2022-01-01,Calgary,138.9
+2022-02-01,Calgary,145.5
+2022-03-01,Calgary,164.8
+2022-04-01,Calgary,155.5
+2022-05-01,Calgary,167.7
+2022-06-01,Calgary,189.5
+2022-07-01,Calgary,183.7
+2022-08-01,Calgary,153.2
+2022-09-01,Calgary,144.3
+2022-10-01,Calgary,167.4
+2022-11-01,Calgary,149.5
+2022-12-01,Calgary,124.0
+2023-01-01,Calgary,128.9
+2023-02-01,Calgary,125.4
+2023-03-01,Calgary,132.2
+2023-04-01,Calgary,145.2
+2023-05-01,Calgary,146.0
+2023-06-01,Calgary,144.6
+2023-07-01,Calgary,141.4
+2023-08-01,Calgary,146.7
+2023-09-01,Calgary,143.2
+2023-10-01,Calgary,137.6
+2023-11-01,Calgary,130.1
+2023-12-01,Calgary,119.8
+2024-01-01,Calgary,125.2
+2024-02-01,Calgary,134.7
+2024-03-01,Calgary,147.1
+2024-04-01,Calgary,159.7
+2024-05-01,Calgary,155.9
+2024-06-01,Calgary,153.7
+2024-07-01,Calgary,158.6
+2024-08-01,Calgary,146.0
+2024-09-01,Calgary,143.5
+2024-10-01,Calgary,144.9
+2024-11-01,Calgary,142.5
+2024-12-01,Calgary,141.0
+2025-01-01,Calgary,153.1
+2025-02-01,Calgary,150.2
+2025-03-01,Calgary,148.0
+2025-04-01,Calgary,130.0
+2025-05-01,Calgary,131.6
+2025-06-01,Calgary,131.3
+2025-07-01,Calgary,130.2
+2025-08-01,Calgary,132.9
+2025-09-01,Calgary,132.3
+2025-10-01,Calgary,124.9
+2025-11-01,Calgary,126.7
+2025-12-01,Calgary,114.4
+2026-01-01,Calgary,121.6
+2020-01-01,Vancouver,139.9
+2020-02-01,Vancouver,145.9
+2020-03-01,Vancouver,146.7
+2020-04-01,Vancouver,96.6
+2020-05-01,Vancouver,113.1
+2020-06-01,Vancouver,127.2
+2020-07-01,Vancouver,131.4
+2020-08-01,Vancouver,130.0
+2020-09-01,Vancouver,125.9
+2020-10-01,Vancouver,122.3
+2020-11-01,Vancouver,123.6
+2020-12-01,Vancouver,126.3
+2021-01-01,Vancouver,134.4
+2021-02-01,Vancouver,141.1
+2021-03-01,Vancouver,149.6
+2021-04-01,Vancouver,152.1
+2021-05-01,Vancouver,155.6
+2021-06-01,Vancouver,161.1
+2021-07-01,Vancouver,169.1
+2021-08-01,Vancouver,165.9
+2021-09-01,Vancouver,156.8
+2021-10-01,Vancouver,162.4
+2021-11-01,Vancouver,159.8
+2021-12-01,Vancouver,157.3
+2022-01-01,Vancouver,170.2
+2022-02-01,Vancouver,177.2
+2022-03-01,Vancouver,198.5
+2022-04-01,Vancouver,198.4
+2022-05-01,Vancouver,220.0
+2022-06-01,Vancouver,225.5
+2022-07-01,Vancouver,203.3
+2022-08-01,Vancouver,193.2
+2022-09-01,Vancouver,205.6
+2022-10-01,Vancouver,209.5
+2022-11-01,Vancouver,184.1
+2022-12-01,Vancouver,164.4
+2023-01-01,Vancouver,179.0
+2023-02-01,Vancouver,183.7
+2023-03-01,Vancouver,183.1
+2023-04-01,Vancouver,188.9
+2023-05-01,Vancouver,188.1
+2023-06-01,Vancouver,202.1
+2023-07-01,Vancouver,197.0
+2023-08-01,Vancouver,206.8
+2023-09-01,Vancouver,203.3
+2023-10-01,Vancouver,182.5
+2023-11-01,Vancouver,178.7
+2023-12-01,Vancouver,171.5
+2024-01-01,Vancouver,168.9
+2024-02-01,Vancouver,175.8
+2024-03-01,Vancouver,196.3
+2024-04-01,Vancouver,210.3
+2024-05-01,Vancouver,199.9
+2024-06-01,Vancouver,184.7
+2024-07-01,Vancouver,182.0
+2024-08-01,Vancouver,173.4
+2024-09-01,Vancouver,173.3
+2024-10-01,Vancouver,173.4
+2024-11-01,Vancouver,174.2
+2024-12-01,Vancouver,171.5
+2025-01-01,Vancouver,186.1
+2025-02-01,Vancouver,188.7
+2025-03-01,Vancouver,183.4
+2025-04-01,Vancouver,165.9
+2025-05-01,Vancouver,173.8
+2025-06-01,Vancouver,165.6
+2025-07-01,Vancouver,164.3
+2025-08-01,Vancouver,168.8
+2025-09-01,Vancouver,171.8
+2025-10-01,Vancouver,161.9
+2025-11-01,Vancouver,161.7
+2025-12-01,Vancouver,147.1
+2026-01-01,Vancouver,153.0
