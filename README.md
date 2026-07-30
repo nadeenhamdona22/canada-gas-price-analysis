@@ -1,17 +1,18 @@
-# 🛢️ Global Conflict & Canadian Gas Prices (2020–2026)
+# 🛢️ Global Oil Prices & Canadian Gas Prices (2020–2026)
 
 ## What This Project Is About
-This project analyzes how global conflict events — specifically the 
-Russia-Ukraine war (2022) and 2026 regional conflict — 
-drove up Canadian retail gasoline prices. Built as a full end-to-end 
-data analytics pipeline for a university course project.
+This project analyzes the relationship between global crude oil prices 
+and Canadian retail gasoline prices from 2020 to 2026, merging two 
+public datasets into a single unified pipeline. Built as a full 
+end-to-end data analytics project covering data cleaning, exploratory 
+analysis, predictive modeling, and dashboard visualization.
 
 ## Key Findings
 - Correlation between WTI crude and Canadian gas price: **0.94** (very strong)
 - Prediction model R² score: **0.84**
 - Most expensive city: **Vancouver (avg 169.65 ¢/L)**
-- Biggest price spike: **June 2022 — 209.97 ¢/L during Russia-Ukraine War**
-- Regional conflict (2026) caused a secondary spike, pushing prices from ~131 to rising
+- Biggest price spike: **June 2022 — 209.97 ¢/L**
+- A secondary price increase occurred in 2026, pushing prices upward from approximately 131 ¢/L
 
 ## Tools Used
 | Tool | Purpose |
@@ -22,7 +23,7 @@ data analytics pipeline for a university course project.
 
 ## How To Run This Project
 1. Download both CSVs into `data/raw/`
-2. Run scripts in order: step2 → step3 → step4 → step5 → step6 → step7 → step8
+2. Run scripts in order: step1 → step2 → step3 → step4 → step5 → step6 → step7 → step8
 3. Open Tableau and connect to `data/cleaned/merged_final.csv`
 
 ## Project Structure
