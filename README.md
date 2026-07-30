@@ -2,7 +2,7 @@
 
 ## What This Project Is About
 This project analyzes how global conflict events — specifically the 
-Russia-Ukraine war (2022) and US/Israel strikes on Iran (2026) — 
+Russia-Ukraine war (2022) and 2026 regional conflict — 
 drove up Canadian retail gasoline prices. Built as a full end-to-end 
 data analytics pipeline for a university course project.
 
@@ -11,7 +11,7 @@ data analytics pipeline for a university course project.
 - Prediction model R² score: **0.84**
 - Most expensive city: **Vancouver (avg 169.65 ¢/L)**
 - Biggest price spike: **June 2022 — 209.97 ¢/L during Russia-Ukraine War**
-- Iran conflict (2026) caused a secondary spike, pushing prices from ~131 to rising
+- Regional conflict (2026) caused a secondary spike, pushing prices from ~131 to rising
 
 ## Tools Used
 | Tool | Purpose |
